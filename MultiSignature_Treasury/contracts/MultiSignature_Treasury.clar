@@ -466,7 +466,6 @@
         (ok amount)
     )
 )
-
 ;; Batch operations for efficiency
 (define-public (batch-add-members (members (list 10 principal)))
     (begin
