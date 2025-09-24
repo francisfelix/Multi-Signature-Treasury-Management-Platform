@@ -184,7 +184,6 @@
 )
 
 ;; Public functions
-
 ;; Initialize the treasury with founding members
 (define-public (initialize (founding-members (list 10 principal)) (initial-threshold uint))
     (begin
