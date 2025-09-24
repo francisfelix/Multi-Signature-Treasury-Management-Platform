@@ -232,7 +232,6 @@
         (ok amount)
     )
 )
-
 ;; Create a new proposal
 (define-public (create-proposal 
     (recipient principal) 
