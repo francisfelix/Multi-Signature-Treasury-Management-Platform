@@ -429,7 +429,6 @@
         (ok limit)
     )
 )
-
 ;; Update daily spending limit
 (define-public (update-daily-limit (new-limit uint))
     (begin
