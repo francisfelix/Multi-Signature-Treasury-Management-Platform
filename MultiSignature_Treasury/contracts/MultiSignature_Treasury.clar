@@ -265,7 +265,6 @@
         )
     )
 )
-
 ;; Vote on a proposal
 (define-public (vote-proposal (proposal-id uint) (vote-for bool))
     (begin
