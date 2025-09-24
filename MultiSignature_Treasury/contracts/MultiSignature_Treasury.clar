@@ -367,7 +367,6 @@
         )
     )
 )
-
 ;; Add a new member (requires multi-sig approval)
 (define-public (add-member (new-member principal))
     (begin
