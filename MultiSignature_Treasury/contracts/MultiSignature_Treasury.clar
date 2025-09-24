@@ -480,7 +480,6 @@
         error (err error)
     )
 )
-
 ;; Get comprehensive treasury status
 (define-read-only (get-treasury-status)
     {
