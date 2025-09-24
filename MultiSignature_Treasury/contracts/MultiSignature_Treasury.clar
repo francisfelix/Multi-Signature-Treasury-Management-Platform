@@ -437,7 +437,6 @@
         (ok new-limit)
     )
 )
-
 ;; Toggle emergency mode
 (define-public (toggle-emergency-mode)
     (begin
