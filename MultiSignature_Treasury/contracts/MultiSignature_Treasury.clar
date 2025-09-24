@@ -215,7 +215,6 @@
         false
     )
 )
-
 ;; Deposit funds to treasury
 (define-public (deposit (amount uint))
     (begin
