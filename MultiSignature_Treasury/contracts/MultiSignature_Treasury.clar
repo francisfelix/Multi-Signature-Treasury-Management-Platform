@@ -301,7 +301,6 @@
         )
     )
 )
-
 ;; Sign a proposal (for multi-sig execution)
 (define-public (sign-proposal (proposal-id uint))
     (begin
