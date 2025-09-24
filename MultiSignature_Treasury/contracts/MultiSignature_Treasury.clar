@@ -409,7 +409,6 @@
         (ok true)
     )
 )
-
 ;; Update signature threshold
 (define-public (update-threshold (new-threshold uint))
     (begin
