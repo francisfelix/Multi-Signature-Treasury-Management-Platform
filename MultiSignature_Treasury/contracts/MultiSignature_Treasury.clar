@@ -321,7 +321,6 @@
         )
     )
 )
-
 ;; Execute a proposal
 (define-public (execute-proposal (proposal-id uint))
     (begin
