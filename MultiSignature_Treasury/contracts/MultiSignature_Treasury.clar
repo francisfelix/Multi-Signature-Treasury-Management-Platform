@@ -384,7 +384,6 @@
         (ok true)
     )
 )
-
 ;; Remove a member
 (define-public (remove-member (member principal))
     (begin
